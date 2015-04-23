@@ -20,7 +20,7 @@ Arrows on list items | Next to each venue, there will be arrows. This will make 
 Bug                  | Description  |
 -------------------- | -------------|
 Overall ADA Rating shows -58,000% | Yep, we're working on that. No where is *that* inaccessible. :smirk: |
-Yes / No Ratings | A
+Yes / No Ratings | Design will update to show whether it's mostly yes or no.
 
 ### Adding reviews and ratings
 Bug                  | Description  |
