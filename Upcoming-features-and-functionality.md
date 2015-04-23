@@ -4,16 +4,7 @@ As we push out new builds (app updates), we'll keep it as up-to-date as possible
 
 ## Functionality: Locations
 
-1. Search bar
-
-Ability to search for a specific location.
-
-- **Status:** Not implemented
-
-- **Version:** 1.0
-
-2. Sorting locations
-
-Ability to sort results by A-Z, Distance and Overall Rating
-**Status:** Not implemented
-**Version:** 1.0
+| Feature       | Description   | Status| Version |
+| ------------- |:-------------:| :----:| -------:|
+| Search bar    | Search for a specific location | Not implemented | 1.0 |
+| Sorting locations | Sort results by A-Z, distance and Overall Rating | Not implemented | 1.0 |
