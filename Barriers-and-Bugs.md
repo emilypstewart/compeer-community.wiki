@@ -1,0 +1,29 @@
+If something is inaccessible or buggy, let us know. Odds are we're working on it, but it's better to address it now than not know about it.
+
+
+### Accessibility
+Bug                  | Description  | Assistive tech / disabilities affected |
+-------------------- | -------------| -----------------------                | 
+VoiceOver hints on spinner | When adding a review, the spinner for "Yes", "No", "Maybe" should provide a hint after a few seconds of inactivity. | VoiceOver
+Color contrast| The color contrast on many sections is way, way too low. | Vision
+Profile button | Profile button should be heavier weight. | Vision
+
+### Design
+Bug                  | Description  |
+-------------------- | -------------|
+Create Account | This form has a new, revamped design. It will make creating an account super easy! |
+Sign In | The login has a new, revamped design being implemented. |
+Icons | The icons will be smaller.|
+Arrows on list items | Next to each venue, there will be arrows. This will make it more obvious that it's tappable. |
+
+### Viewing reviews and ratings
+Bug                  | Description  |
+-------------------- | -------------|
+Overall ADA Rating shows -58,000% | Yep, we're working on that. No where is *that* inaccessible. :smirk: |
+Yes / No Ratings | A
+
+### Adding reviews and ratings
+Bug                  | Description  |
+-------------------- | -------------|
+Doesn't update immediately | After you submit a review, it doesn't refresh to show it. |
+Submitted! Thanks! Overlaps | After you submit a review, the thank you text is halfway off screen. |
