@@ -5,24 +5,24 @@ As we push out new builds (app updates), we'll keep it as up-to-date as possible
 ### Locations
 
 | Feature       | Description   | Status| Version |
-| ------------- |----------------------|-----------| -------:|
+| ------------- |-------------- |-----------| -------:|
 | Search bar    | Search for a specific location | Not done | 1.0 |
 | Sort locations | Sort results by A-Z, distance and Overall Rating | Not done | 1.0 |
 
 ### Adding reviews
 
 | Feature       | Description   | Status| Version |
-| ------------- |----------------------| ----------- | -------:|
+| ------------- |-------------- |----------- | -------:|
 | Written review category | When adding a written review, you can mark which category (cognitive, hearing, motor or vision) that it applies to | Not done | 1.0 |
 
 ### Ratings and reviews
 | Feature       | Description   | Status| Version |
-| ------------- |-------------| --------- | -------:|
+| ------------- |-------------- |--------- | -------:|
 | Flag a review | Let's keep spammers and haters out.  :no_good: We'll need your help doing that. | Not started | 1.0 |
 
 ### User accounts
 | Feature       | Description   | Status| Version |
-| ------------- |-------------| -----------| -------:|
+| ------------- |-------------- |-----------| -------:|
 | Change password | Reset and change your password | Broken | 1.0 |
 | Delete account | :crying_cat_face: They say if you love something let it be free. | Not started | 1.0 |
 | Adjust categories | Only show reviews and accommodations relevant to you.  | Broken | 1.0 |
