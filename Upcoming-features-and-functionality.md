@@ -4,7 +4,9 @@ We're so excited to finally share Compeer with Beta Testers. We really value any
 As we push out new builds (app updates), we'll keep it as up-to-date as possible. Given the constraints of a two-person dev / design team, we have to prioritize features. Things that are marked "1.0" will be implemented before launch. Everything else will be implemented once we get the app out the door.
 
 ### Finding Locations
+
 1. Search bar
+
 Ability to search for a location.
 
 **Status:** Not implemented
