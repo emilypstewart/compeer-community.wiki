@@ -2,26 +2,26 @@ We're so excited to finally share Compeer with Beta Testers. We really value any
 
 As we push out new builds (app updates), we'll keep it as up-to-date as possible. Given the constraints of a two-person dev / design team, we have to prioritize features. Things that are marked "1.0" will be implemented before launch. Everything else will be implemented once we get the app out the door.
 
-## Functionality: Locations
+### Functionality: Locations
 
 | Feature       | Description   | Status| Version |
 | ------------- |-------------|:----:| -------:|
 | Search bar    | Search for a specific location | Not implemented | 1.0 |
 | Sorting locations | Sort results by A-Z, distance and Overall Rating | Not implemented | 1.0 |
 
-## Adding reviews
+### Adding reviews
 
 | Feature       | Description   | Status| Version |
 | ------------- |:-------------:| :----:| -------:|
 | Mark written review category | When writing a written review, you can mark which category it applies to | Not implemented | 1.0 |
 | Sorting locations | Sort results by A-Z, distance and Overall Rating | Not implemented | 1.0 |
 
-## Ratings and reviews
+### Ratings and reviews
 | Feature       | Description   | Status| Version |
 | ------------- |:-------------:| :----:| -------:|
 | Flag a review | :no_good: Keep spammers and haters out. | Not implemented | 1.0 |
 
-## User accounts
+### User accounts
 | Feature       | Description   | Status| Version |
 | ------------- |:-------------:| :----:| -------:|
 | Change password | Reset and change your password | Not implemented | 1.0 |
