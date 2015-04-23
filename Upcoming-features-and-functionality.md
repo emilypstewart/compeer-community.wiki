@@ -5,6 +5,7 @@ As we push out new builds (app updates), we'll keep it as up-to-date as possible
 ## Functionality: Locations
 
 1. Search bar
+
 - Ability to search for a location.
 
 - **Status:** Not implemented
