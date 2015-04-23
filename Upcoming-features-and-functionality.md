@@ -13,7 +13,7 @@ As we push out new builds (app updates), we'll keep it as up-to-date as possible
 
 | Feature       | Description   | Status| Version |
 | ------------- |----------------------| :-----------: | -------:|
-| Mark written review category | When adding a written review, you can mark which category it applies to | Not done | 1.0 |
+| Written review category | When adding a written review, you can mark which category (cognitive, hearing, motor or vision) that it applies to | Not done | 1.0 |
 
 ### Ratings and reviews
 | Feature       | Description   | Status| Version |
