@@ -19,6 +19,7 @@ Arrows on list items | Next to each venue, there will be arrows. This will make 
 ### Viewing reviews and ratings
 Bug                  | Description  |
 -------------------- | -------------|
+Hide "Private" locations | Right now it's showing all locations. We plan on hiding private locations, so places like "RhOnDa''s ParTY PALACE <33" won't be visible.
 Overall ADA Rating shows -58,000% | Yep, we're working on that. No where is *that* inaccessible. :smirk: |
 Yes / No Ratings | Design will update to show whether it's mostly yes or no.
 
