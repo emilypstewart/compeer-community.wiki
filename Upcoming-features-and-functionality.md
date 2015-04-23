@@ -14,6 +14,6 @@ Ability to search for a specific location.
 
 2. Sorting locations
 
-- Ability to sort results by A-Z, Distance and Overall Rating
-- **Status:** Not implemented
-- **Version:** 1.0
+Ability to sort results by A-Z, Distance and Overall Rating
+**Status:** Not implemented
+**Version:** 1.0
