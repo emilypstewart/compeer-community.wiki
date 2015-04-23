@@ -27,3 +27,10 @@ Bug                  | Description  |
 -------------------- | -------------|
 Doesn't update immediately | After you submit a review, it doesn't refresh to show it. |
 Submitted! Thanks! Overlaps | After you submit a review, the thank you text is halfway off screen. |
+Marking yes / no on accommodations | Sometimes it marks the opposite response :weary:. |
+
+### Adjusting categories
+Bug                  | Description  |
+-------------------- | -------------|
+Color bar doesn't change | The color bar doesn't change if you enable / disable a category. |
+Not all accommodations show | After you adjust your category prefs, the accommodations start disappearing. |
