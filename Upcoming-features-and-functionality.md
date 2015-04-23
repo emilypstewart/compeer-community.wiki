@@ -18,7 +18,7 @@ As we push out new builds (app updates), we'll keep it as up-to-date as possible
 ### Ratings and reviews
 | Feature       | Description   | Status| Version |
 | ------------- |-------------| --------- | -------:|
-| Flag a review | :no_good: Keep spammers and haters out. | Not started | 1.0 |
+| Flag a review | :no_good: Let's keep spammers and haters out. We'll need your help doing that. | Not started | 1.0 |
 
 ### User accounts
 | Feature       | Description   | Status| Version |
