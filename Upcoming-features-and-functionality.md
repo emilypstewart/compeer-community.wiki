@@ -25,7 +25,7 @@ As we push out new builds (app updates), we'll keep it as up-to-date as possible
 | ------------- |-------------- |-----------| -------:|
 | Change password | Reset and change your password | Broken | 1.0 |
 | Delete account | :crying_cat_face: They say if you love something let it free. | Not started | 1.0 |
-| Adjust categories | Only show reviews and accommodations relevant to you.  | Broken | 1.0 |
+| Adjust categories | Only show reviews and accommodations relevant to you.  | Fixing | 1.0 |
 | Delete reviews | Sometimes you make a typo. We want you to be able to delete it. | Not started | 1.0 |
 | Drafts of reviews | Sometimes Mizzou Wireless goes down (okay, a lot). This will work similar to Twitter drafts. | Not started | 1.5 |
 | Change email address | You might want to change your email, but not lose all your reviews   | Not started | 2.0 |
