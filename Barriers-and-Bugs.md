@@ -31,7 +31,7 @@ Submitted! Thanks! Overlaps | After you submit a review, the thank you text is h
 Marking yes / no on accommodations | Sometimes it marks the opposite response :weary:. |
 
 ### Adjusting categories
-Bug                  | Description  |
--------------------- | -------------|
-Color bar doesn't change | The color bar doesn't change if you enable / disable a category. |
-Not all accommodations show | After you adjust your category prefs, the accommodations start disappearing. |
+Bug                  | Description  | Status
+-------------------- | -------------|----------|
+Color bar doesn't change | The color bar doesn't change if you enable / disable a category. | Resolved.
+Not all accommodations show | After you adjust your category prefs, the accommodations start disappearing. | QA Testing |
