@@ -33,5 +33,5 @@ Marking yes / no on accommodations | Sometimes it marks the opposite response :w
 ### Adjusting categories
 Bug                  | Description  | Status
 -------------------- | -------------|----------|
-Color bar doesn't change | The color bar doesn't change if you enable / disable a category. | Resolved.
+Color bar doesn't change | The color bar doesn't change if you enable / disable a category. | Resolved
 Not all accommodations show | After you adjust your category prefs, the accommodations start disappearing. | QA Testing |
